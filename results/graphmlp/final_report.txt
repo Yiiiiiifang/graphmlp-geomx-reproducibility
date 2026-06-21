@@ -1,0 +1,13 @@
+RESUMED FAST GRAPHMLP DIAGNOSTICS COMPLETE
+================================================================================
+Device: cpu
+Outer CV: 5-fold x 10 repeats
+
+                 variant  n_outer_folds  accuracy_mean  accuracy_std  macro_precision_mean  macro_precision_std  macro_recall_mean  macro_recall_std  macro_f1_mean  macro_f1_std  balanced_accuracy_mean  balanced_accuracy_std  macro_auroc_ovr_mean  macro_auroc_ovr_std  macro_auprc_ovr_mean  macro_auprc_ovr_std  log_loss_mean  log_loss_std
+GraphMLP_no_class_weight             50       0.898333      0.075836              0.732737             0.251491           0.729704          0.212628       0.721964      0.227803                0.729704               0.212628              0.960380             0.057072              0.901783             0.118375       0.419217      0.384390
+            No_graph_MLP             50       0.893333      0.089151              0.753768             0.221870           0.792222          0.204165       0.757719      0.211448                0.792222               0.204165              0.955249             0.068907              0.907007             0.131547       0.294942      0.267601
+  GraphMLP_no_adjustment             50       0.901667      0.086978              0.756613             0.242284           0.770000          0.222080       0.751425      0.228258                0.770000               0.222080              0.954544             0.085737              0.912787             0.137265       0.306993      0.317868
+           GraphMLP_full             50       0.875000      0.102754              0.689985             0.232381           0.725333          0.217594       0.692543      0.223716                0.725333               0.217594              0.939733             0.085721              0.881172             0.150339       0.380921      0.341812
+     GraphMLP_focal_loss             50       0.748333      0.176969              0.664894             0.192812           0.772296          0.209150       0.661655      0.207025                0.772296               0.209150              0.920650             0.127784              0.883124             0.158584       0.583345      0.277953
+
+Training metrics are auxiliary; outer-test metrics remain primary.

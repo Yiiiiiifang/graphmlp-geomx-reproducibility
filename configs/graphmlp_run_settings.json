@@ -1,0 +1,26 @@
+{
+  "device": "cpu",
+  "outer_cv": "5-fold x 10 repeats",
+  "n_AOI": 60,
+  "n_expression_features": 1852,
+  "same_model_hyperparameters": {
+    "pca_dim": 25,
+    "k": 8,
+    "hidden": 8,
+    "dropout": 0.1,
+    "lr": 0.01,
+    "weight_decay": 1e-06,
+    "weight_strength": 1.3,
+    "focal_gamma": 1.5,
+    "epochs": 350,
+    "patience": 40,
+    "class_adjustment": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "resume_from_existing_partial_files": true,
+  "metric_logging_interval_epochs": 10,
+  "note": "Completed fold/variant results were retained; missing work was continued."
+}

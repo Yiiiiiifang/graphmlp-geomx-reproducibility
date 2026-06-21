@@ -1,0 +1,31 @@
+{
+  "mode": "full",
+  "data_dir": "D:\\ISCIENCE\u8fd4\u4fee\\data_processed",
+  "output_dir": "D:\\ISCIENCE\u8fd4\u4fee\\results_unified_benchmark",
+  "models": [
+    "LogisticRegression",
+    "SVM_Linear",
+    "SVM_RBF",
+    "RandomForest",
+    "XGBoost",
+    "LightGBM",
+    "MLP",
+    "GCN"
+  ],
+  "outer_splits": 5,
+  "outer_repeats": 10,
+  "inner_splits": 3,
+  "search_iter": 8,
+  "gnn_trials": 8,
+  "gcn_epochs": 400,
+  "random_state": 20260617,
+  "classes": [
+    "COVID",
+    "H1N1",
+    "Normal"
+  ],
+  "n_AOI": 60,
+  "n_genes": 1852,
+  "primary_metric": "balanced_accuracy",
+  "secondary_metric": "macro_f1"
+}

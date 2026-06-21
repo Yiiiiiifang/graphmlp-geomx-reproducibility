@@ -1,0 +1,51 @@
+UNIFIED NESTED BENCHMARK COMPLETE
+================================================================================
+Mode: full
+AOIs: 60; genes: 1852; classes: ['COVID', 'H1N1', 'Normal']
+Outer CV: 5 folds x 10 repeats
+Inner CV: 3 folds
+Primary selection metric: balanced accuracy
+Secondary selection metric: macro-F1
+Models: LogisticRegression, SVM_Linear, SVM_RBF, RandomForest, XGBoost, LightGBM, MLP, GCN
+Elapsed seconds: 1135.7
+
+Best model under the predeclared rule:
+selection_rank                        1
+model                          LightGBM
+n_outer_folds                        50
+accuracy_mean                     0.895
+accuracy_std                   0.074934
+accuracy_ci95_low              0.873704
+accuracy_ci95_high             0.916296
+balanced_accuracy_mean         0.788519
+balanced_accuracy_std           0.17574
+balanced_accuracy_ci95_low     0.738574
+balanced_accuracy_ci95_high    0.838463
+macro_precision_mean           0.765854
+macro_precision_std            0.207157
+macro_precision_ci95_low        0.70698
+macro_precision_ci95_high      0.824727
+macro_recall_mean              0.788519
+macro_recall_std                0.17574
+macro_recall_ci95_low          0.738574
+macro_recall_ci95_high         0.838463
+macro_f1_mean                  0.763152
+macro_f1_std                   0.183522
+macro_f1_ci95_low              0.710995
+macro_f1_ci95_high             0.815308
+macro_auroc_ovr_mean           0.940493
+macro_auroc_ovr_std            0.079691
+macro_auroc_ovr_ci95_low       0.917845
+macro_auroc_ovr_ci95_high      0.963141
+macro_auprc_ovr_mean           0.901923
+macro_auprc_ovr_std            0.117081
+macro_auprc_ovr_ci95_low       0.868649
+macro_auprc_ovr_ci95_high      0.935197
+log_loss_mean                  0.380002
+log_loss_std                   0.363466
+log_loss_ci95_low              0.276706
+log_loss_ci95_high             0.483298
+
+Interpretation warning:
+Disease group is aligned with ScanLabel in this dataset; results estimate
+within-dataset AOI discrimination, not unseen-patient/slide generalization.

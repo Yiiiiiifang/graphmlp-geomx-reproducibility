@@ -1,0 +1,16 @@
+name: graphmlp-geomx
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.24
+  - pandas>=2.0
+  - scipy>=1.10
+  - scikit-learn>=1.4
+  - matplotlib>=3.8
+  - umap-learn>=0.5.5
+  - pytorch>=2.0
+  - xgboost>=2.0
+  - lightgbm>=4.0
+

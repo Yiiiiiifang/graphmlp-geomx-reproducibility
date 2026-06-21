@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying revised manuscript."
+title: "Leakage-controlled GraphMLP analysis of GSE209537"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Boyuan
+  - family-names: Zhang
+    given-names: Yifang
+  - family-names: Jia
+    given-names: Ziyu
+  - family-names: Yin
+    given-names: Chengliang
+repository-code: "https://github.com/Yiiiiiifang/graphmlp-geomx-reproducibility"
+version: 1.0.0
+date-released: 2026-06-21
